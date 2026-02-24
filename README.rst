@@ -77,9 +77,8 @@ usually it can be loaded with
 
 .. code:: bash
 
-    module load gsl
-
-    env | grep GSL  # check if GSL path is reasonable
+    module purge  # optional, to clear old modules that may conflict
+    module load gcc openmpi boost
 
 On a common PC/Linux system, refer to your package vendor how to
 install gsl and gsl-devel.
